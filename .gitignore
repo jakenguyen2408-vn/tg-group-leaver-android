@@ -1,0 +1,20 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+*.keystore
+*.jks
+
+# TDLib native library — too large for git, download via scripts/download-tdlib.sh
+app/libs/tdlib.aar
+app/libs/tdjni.so
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive
+keystore.properties
